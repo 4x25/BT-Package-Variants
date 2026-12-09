@@ -395,6 +395,34 @@
       "source_asset_id": 805125656,
       "source_release_id": 461674974,
       "source_sha256": "08df4597c84b26ca6354fca151e854c646ff48bea671ec56e261ed3d54ebec00"
+    },
+    "v0.9.45": {
+      "fingerprint": "faf5c82a3aeade78598bd14a8de4c43b75d9fbac52baa5bfe736e0690ce5bfab",
+      "outputs": {
+        "com.chinasoul.bt1.apk": {
+          "sha256": "80773f9a0584f43da3175625fb091a4ab020dcc095f805a96aa50af4439dde0d",
+          "size": 3669679
+        },
+        "com.chinasoul.bt2.apk": {
+          "sha256": "f923529aea7b812943db38abb8de34a00234472767d763c820c83a3eae908e51",
+          "size": 3669679
+        },
+        "com.chinasoul.bt3.apk": {
+          "sha256": "ccc1d7e85361a1d83c6a7ef27e297683ab7cb1d3b60c5e631db53ba4d163e003",
+          "size": 3669679
+        },
+        "com.chinasoul.bt4.apk": {
+          "sha256": "f21520bba7e5f5fda6e24af782c8a21e3c8dfbe91e3aa019610b2f74e54bd607",
+          "size": 3669679
+        },
+        "com.chinasoul.bt5.apk": {
+          "sha256": "ec10eb578c24e908401c105c95b3281d71b30c4c799824c5d0c5da495a1c6c90",
+          "size": 3669679
+        }
+      },
+      "source_asset_id": 854898522,
+      "source_release_id": 475022171,
+      "source_sha256": "a7c4e8eb49bbc53833cf7c5b7a59ee46ab4661b00e628feb0a12fb065aa6df86"
     }
   },
   "schema": 1,
